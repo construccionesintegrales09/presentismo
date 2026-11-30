@@ -292,10 +292,17 @@ navigator.geolocation.getCurrentPosition(
     });
 
     document.getElementById("resultado").innerHTML =
-      "✅ Registro enviado.<br><br>" +
-      "Empleado: " + empleadoNombre + "<br>" +
-      "Actividad: " + actividad + "<br>" +
-      "Distancia: " + Math.round(distancia) + " metros.";
+  "✅ Registro enviado.<br><br>" +
+  "Empleado: " + empleadoNombre + "<br>" +
+  "Fecha: " + ahora.toLocaleDateString("es-AR") + "<br>" +
+  "Hora: " + ahora.toLocaleTimeString("es-AR", {
+    hour: "2-digit",
+    minute: "2-digit",
+    second: "2-digit",
+    hour12: false
+  }) + "<br>" +
+  "Actividad: " + actividad + "<br>" +
+  "Distancia: " + Math.round(distancia) + " metros.";
 
   },
 
